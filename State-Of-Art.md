@@ -1,10 +1,11 @@
 **Bike Sharing Demand Prediction**
 **State Of Art**
 
-Bike Sharing Demand Prediction: A Comprehensive Overview
+**Bike Sharing Demand Prediction: A Comprehensive Overview**
 
 
-1. Introduction
+**1. Introduction**
+
 Bike-sharing programs have emerged as a sustainable and convenient mode of transportation in urban areas worldwide, offering a viable alternative to private vehicles and public transit. 
 These programs involve a network of shared bicycles that users can rent for short periods, promoting eco-friendly travel, reducing traffic congestion, and fostering healthier lifestyles.
 However, the success of bike-sharing programs hinges on the efficient management and allocation of bicycles to meet user demand effectively. This is where Bike Sharing Demand Prediction plays a crucial role.
@@ -13,7 +14,8 @@ Accurate demand prediction enables bike-sharing operators to optimize bike alloc
 improving resource utilization, and ultimately ensuring the long-term sustainability of these programs.
 
 
-2. Relevance of the Project
+**2. Relevance of the Project**
+
 Bike Sharing Demand Prediction is a critical aspect of modern urban mobility and holds significant relevance for various stakeholders. Here are some key reasons highlighting its importance:
 •	Improved System Efficiency: By accurately predicting demand, operators can ensure that enough bikes are available at popular locations during peak hours,
 minimizing user frustration and maximizing system usage. This leads to better resource utilization and overall system efficiency.
@@ -27,7 +29,8 @@ optimize infrastructure accordingly. This contributes to better urban planning a
 Accurate demand prediction further supports these environmental benefits by ensuring optimal bike allocation and system usage.
 
 
-3. Past History (2013-2023)
+**3. Past History (2013-2023)**
+
 The field of Bike Sharing Demand Prediction has evolved significantly over the past decade, with continuous advancements in methodologies and techniques. Here's a historical overview of key developments:
 •	2013-2017: During the early years, the focus was primarily on utilizing historical usage data and basic statistical models, such as time series analysis and regression techniques, to forecast demand. 
 Researchers explored factors like seasonality, day of the week, and hour of the day to identify patterns and predict future demand.
@@ -37,7 +40,8 @@ These models leveraged historical data and additional features, like weather con
 Hybrid models that combine machine learning with other approaches, such as agent-based modeling and simulation, have also gained traction for capturing complex system dynamics.
 
 
-4. Expectations in 2025 and Beyond
+**4. Expectations in 2025 and Beyond**
+
 The future of Bike Sharing Demand Prediction holds tremendous potential for further innovation and enhancement. Here are some key expectations for the coming years:
 •	Deep Learning and AI: Deep learning techniques, including recurrent neural networks (RNNs) and convolutional neural networks (CNNs), are expected to play a crucial role 
 in capturing complex spatiotemporal patterns and improving prediction accuracy. AI-powered systems will automate demand forecasting and optimize bike allocation in real-time.
@@ -47,7 +51,8 @@ location, and environmental conditions. This data will enable more accurate and 
 Recommender systems and user profiling techniques will enable bike-sharing operators to anticipate individual user needs and provide tailored recommendations for bike rentals.
 •	Integration with Smart City Initiatives: Bike Sharing Demand Prediction will be seamlessly integrated with smart city initiatives, such as traffic management systems, public transit networks, and environmental monitoring platforms. This integration will foster better urban planning, optimize resource allocation, and promote sustainable transportation solutions.
 
-References:
+**References:**
+
 I have used the following references to create this document:
 1.	github.com/shashankvmaiya/Bike-Sharing-Demand-Prediction
 2.	www.analyticsvidhya.com/blog/2023/05/end-to-end-case-study-bike-sharing-demand-prediction/
