@@ -1,4 +1,5 @@
 **Bike Sharing Demand Prediction Algorithm:**
+
 **1.	Data Acquisition:**
 
 Identify and select a suitable bike-sharing dataset from a reliable source (e.g., public repositories, APIs, or bike-sharing operators).
