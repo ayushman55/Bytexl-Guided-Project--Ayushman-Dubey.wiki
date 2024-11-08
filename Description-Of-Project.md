@@ -1,6 +1,7 @@
 **Bike Sharing Demand Prediction: A Comprehensive Project Description**
 
 **Project Summary**
+
 In recent years, urban areas such as San Francisco, New York, Chicago, and Los Angeles have seen the emergence of various bike and scooter ride sharing companies,
 Including Bird, Capital Bikeshare, and Citi Bike. These businesses face the critical challenge of accurately predicting the demand for their services on any given day. 
 Having too many bikes can result in resource wastage, including bike maintenance and parking space, while having too few bikes can lead to revenue loss, 
